@@ -1,0 +1,35 @@
+# Taramanın anayasası. Her değişiklikte `surum` artar, eski dosya protokol_gecmisi/ altına kopyalanır.
+baslik: "<çalışmanın kısa adı>"
+arastirma_sorusu: >
+  <X koşulunda Y yöntemi Z sonucunu nasıl etkiler? Tek soru, ölçülebilir sonuç.>
+
+# Zorunlu kriterlerin hepsi sağlanmalı. Destekleyiciler ilgi puanını yükseltir.
+dahil_kriterleri:
+  - "ZORUNLU Z1 - <yöntem ya da olgu>"
+  - "ZORUNLU Z2 - <malzeme, nüfus ya da alan>"
+  - "DESTEKLEYICI D1 - <tezin merkezine yaklaştıran özellik>"
+dislama_kriterleri:
+  - "E1 - <en sık karışan komşu konu>"
+  - "E2 - <kapsam dışı alan>"
+belirsizlik_kurali: "Özet yoksa ya da yetersizse dışlama; belirsiz de. Sınır vakada dahil tarafına yat."
+
+yil_baslangic: 2000
+yil_bitis: null
+
+# Fiilen koşturulan her sorgu buraya geri yazılır; yoksa tarama tekrar üretilemez.
+arama_terimleri:
+  - "<çapa> (<fiil1> OR <fiil2>) <alan>"
+# Sonuçların kaçında alanının vazgeçilmez kelimesi geçiyor? Bu listeyle ölçülür.
+capa_kelimeleri: ["<kelime1>", "<kelime2>"]
+
+bilinen_makaleler:
+  aramada_kullanilan: ["<doi>"]
+  kor_sinav: ["<doi>"]        # aramayı kurarken bunlara BAKMA; yalnız ölçüm için
+
+durma:
+  hedef_yakalama: 0.95
+  alfa: 0.05
+  parti: 200                  # eleme başlamadan sabitlenir, sonra değişmez
+
+surum: 1
+guncellendi: "<YYYY-AA-GG>"
